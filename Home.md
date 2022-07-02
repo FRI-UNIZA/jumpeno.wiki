@@ -1,6 +1,6 @@
 # Jumpeno Wiki
 
-<span dir="">![](/jumpeno/jumpeno/-/wikis/uploads/6c68b23342e7dbbb6d0d5498d329594e/image.png)</span>
+<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000462-cc6b2770-ab4b-4eab-83aa-bcb7fbc1665a.png))</span>
 
 ## Krátky popis
 
@@ -18,13 +18,13 @@ Aplikácia sa skladá z troch hlavných častí
 
 <span dir="">Pre spustenie aplikácie jumpeno je potrebné spustiť server cez command line, pomocou príkazu "dotnet watch run" v cieľovom umiestení projektu. Po spustení sa klienti na server pripájajú prostredníctvom načítanej webovej stránky v prehliadači.</span>
 
-<span dir="">![](/jumpeno/jumpeno/-/wikis/uploads/814474efc165b112418ea9973e32c7a4/image.png)</span>
+<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000470-019bca7a-34f5-44b6-9002-02d5f22cd791.png))</span>
 
 ## [Komunikácia medzi klientom a serverom](Communication)
 
 <span dir="">Aplikácia Jumpeno je hostovaná Blazor WebAssembly aplikácia (lientská aplikácia využíva back-end (server) aplikáciu pre poskytovanie svojich súborov). Hostovaná Blazor WebAssembly </span>[<span dir="">klient</span>](/jumpeno/jumpeno/-/wikis/Client)<span dir=""> aplikácia komunikuje s back-end </span>[<span dir="">server</span>](/jumpeno/jumpeno/-/wikis/Server)<span dir=""> aplikáciou hostovanou na </span>[<span dir="">ASP.NET</span>](http://ASP.NET)<span dir=""> Core cez sieť pomocou volaní webových rozhraní API alebo SignalR</span>.
 
-![komunikacia](uploads/c5519d55566b750df68297a5c83eb88d/komunikacia.png)
+![komunikacia](![image](https://user-images.githubusercontent.com/48646883/177000476-5d1607c7-f444-4d68-9a76-a9831348e2f2.png))
 
 ### Volania webových rozhraní
 
@@ -48,19 +48,19 @@ Návštevník, ktorý nevstupuje do deja hry, môže jedine sledovať jej priebe
 
 Užívateľ<span dir="">, ktorý sa prihlásil pod anonymným účtom. Anonymnému účtu je pridelené náhodné meno a avatar. Účet je dočasný, nie je dlhodobo ukladaný v databáze</span>. Anonym môže vytvárať nové hry, spravovať lobby a pripájať sa do existujúcich hier.
 
-![image](uploads/f4b1d5e64770b4aaa7f3c0f933f85cd7/image.png)
+![image](![image](https://user-images.githubusercontent.com/48646883/177000486-07a10fdd-c224-4cf2-a069-7be45fd898de.png))
 
 ### Hráč
 
 <span dir="">Užívateľ, ktorý má na stránke vytvorený účet s unikátnym menom, dlhodobo ukladaný v databáze.</span> Má rovnaké práva ako anonym a navyše môže spravovať svoj profil (meniť heslo a avatara, stiahnuť údaje profilu, zmazať profil)
 
-![image](uploads/46d4b5b4a813f003a757d3a1aa9aba08/image.png)
+![image](![image](https://user-images.githubusercontent.com/48646883/177000494-4cf7074d-6237-4355-9d30-afc7f7b73e53.png))
 
 ### Admin
 
 <span dir="">Užívateľ, ktorý má najväčšie práva v celej aplikácií. Na rozdiel od ostatných hráčov môže vytvárať, upravovať a mazať mapy.</span>
 
-![image](uploads/f6a5a770d137e55b1a5d2ea8e70c6ac5/image.png)
+![image](![image](https://user-images.githubusercontent.com/48646883/177000499-7deaf34c-c8eb-42a2-9fc0-40ea9544d8cc.png))
 
 ## [Scenáre aplikácie](Scenarios)
 
@@ -68,16 +68,16 @@ Užívateľ<span dir="">, ktorý sa prihlásil pod anonymným účtom. Anonymné
 
 Návštevník má po načítaní stránky na výber z možností prihlásenia, registrácie a vytvorenie anonymného účtu.
 
-<span dir="">![](/jumpeno/jumpeno/-/wikis/uploads/29f80caa66da8ed878ed5f3778f52a6c/image.png)</span>
+<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000504-16c0ea77-8ff2-411f-b0ae-c20899e54900.png))</span>
 
 ### Vytvorenie hry užívateľom
 
 Užívateľ má po navštívení stránky možnosť prihlásiť sa pomocou registrovaného alebo anonymného účtu. Prihlásený užívateľ môže následne vytvoriť hru Jumpeno.
 
-<span dir="">![](/jumpeno/jumpeno/-/wikis/uploads/af6c592928e8ece5c18a2483aad71fed/image.png)</span>
+<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000509-c6de37ac-f502-47d9-bf97-565da140af2b.png))</span>
 
 ### Pripojenie do hry užívateľom
 
 Užívateľ má možnosť pripojiť sa do už vytvorenej hry buď ako hráč, kedy je vyzvaný k prihláseniu, alebo ako spectator bez potreby prihlasovania.
 
-<span dir="">![](/jumpeno/jumpeno/-/wikis/uploads/00df2f3c236ba5b7fe141be9cc787693/image.png)</span>
+<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000510-9dcae88c-e3a7-4bd5-8064-39477924d123.png))</span>
