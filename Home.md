@@ -1,6 +1,6 @@
 # Jumpeno Wiki
 
-<span dir="">![](![image](https://user-images.githubusercontent.com/48646883/177000462-cc6b2770-ab4b-4eab-83aa-bcb7fbc1665a.png))</span>
+<span dir="">![1](https://user-images.githubusercontent.com/48646883/177000588-5bb1fa16-4971-40c9-b2dd-3bfbd24e0f91.png)</span>
 
 ## Krátky popis
 
