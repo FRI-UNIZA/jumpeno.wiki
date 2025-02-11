@@ -1,4 +1,4 @@
-![Jumpeno](https://github.com/user-attachments/assets/d06667e6-941a-48b3-afea-68196f0c6a40)
+![Jumpeno](https://github.com/user-attachments/assets/c91cda62-5316-4446-ba3c-d0d619df5798)
 
 Diagram was created in [NClass - Free UML Class Designer](https://nclass.sourceforge.net).
 
