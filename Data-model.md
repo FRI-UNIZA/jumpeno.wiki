@@ -2,5 +2,5 @@
 
 Diagram was created in [Toad Data Modeler Freeware](https://support.quest.com/download-install-detail/6109548).
 
-Download Gist:
+Download:
 missing
