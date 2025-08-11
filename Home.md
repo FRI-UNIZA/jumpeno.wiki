@@ -8,6 +8,13 @@ According to its name, jumping is the key.
 Your goal is to jump on other players to eliminate them and be the last Jumper standing.
 
 ## Info
-The project file "README.md" contains all the information about starting and configuring the project.
+Repository file "README.md" contains all the information about starting and configuring the project.
 
-You can find additional useful information in the provided wiki pages.
+You can find additional info in the provided wiki pages.
+
+## Versions
+Project uses semantic versioning.
+
+Current Jumpeno major version is 2+.
+
+Older versions can be found in branches, and additional information is available in pages with the prefix "archive".
