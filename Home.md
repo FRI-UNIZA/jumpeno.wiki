@@ -15,6 +15,6 @@ You can find additional info in the provided wiki pages.
 ## Versions
 Project uses **semantic versioning**.
 
-Current Jumpeno major version is **2+**.
+Current Jumpeno major version is **2**.
 
 Older versions can be found in branches, and additional info is available in pages with the prefix **"archive-v"**.
