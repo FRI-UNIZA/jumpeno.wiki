@@ -3,9 +3,12 @@
 
 ## About
 Jumpeno is a battle-royale type of game.
+
 According to its name, jumping is the key.
+
 Your goal is to jump on other players to eliminate them and be the last Jumper standing.
 
 ## Info
 The project file "README.md" contains all the information about starting and configuring the project.
+
 You can find additional useful information in the provided wiki pages.
