@@ -1,4 +1,4 @@
-<img width="400px" height="282px" alt="image" src="https://github.com/user-attachments/assets/cbdcceab-b850-4d91-8528-1e930fd665e1" />
+<img width="1122" alt="Jumpeno-Poster" src="https://github.com/user-attachments/assets/7ce928cb-45a3-4f53-9245-7f4cc0e70bcf" />
 
 [Jumpeno-Poster.pdf](https://drive.google.com/file/d/1upwxsXxbidFX4ISC0Bjo740f0fagUzpK/view?usp=drive_link)
 
