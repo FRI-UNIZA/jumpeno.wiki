@@ -12,6 +12,9 @@ Repository file **"README.md"** contains all the information about starting and 
 
 You can find additional info in the provided wiki pages.
 
+## Development Workflow
+Branching model together with implementation, testing and deployment steps are explained in [Development Workflow(https://github.com/FRI-UNIZA/jumpeno/wiki/Development-Workflow).
+
 ## Versions
 Project uses **semantic versioning**.
 
