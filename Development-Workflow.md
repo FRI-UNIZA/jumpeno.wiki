@@ -1,3 +1,3 @@
-<img width="2935" alt="Jumpeno-Workflow" src="https://github.com/user-attachments/assets/dee18913-2f45-42a6-87e3-cef1773f56ea" />
+<img width="2935" alt="Jumpeno-Workflow" src="https://github.com/user-attachments/assets/4095e0d8-e6ff-4082-987a-fb831741febd" />
 
-[Jumpeno-Workflow.bmp](https://github.com/user-attachments/files/22192504/Jumpeno-Workflow.bmp)
+[Jumpeno-Workflow.bmp](https://github.com/user-attachments/files/22193832/Jumpeno-Workflow.bmp)
