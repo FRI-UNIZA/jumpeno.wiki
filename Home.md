@@ -13,11 +13,11 @@ Repository file **"README.md"** contains all the information about starting and 
 You can find additional info in the provided wiki pages.
 
 ## Development Workflow
-Branching model with implementation, testing and deploy steps is explained in [Development Workflow](https://github.com/FRI-UNIZA/jumpeno/wiki/Development-Workflow).
+For details about branching model, implementation, testing, and deployment steps visit [Development Workflow](https://github.com/FRI-UNIZA/jumpeno/wiki/Development-Workflow).
 
 ## Versions
 Project uses **semantic versioning**.
 
 Current Jumpeno major version is **2**.
 
-Older versions can be found in branches, and additional info is available in pages with the prefix **"archive-v"**.
+Older versions can be found in branches and additional info is available on wiki pages with the prefix **"archive-v"**.
