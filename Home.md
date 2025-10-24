@@ -19,5 +19,3 @@ For details about branching model visit [Development Workflow](https://github.co
 Project uses **semantic versioning**.
 
 Current Jumpeno major version is **2**.
-
-Older versions can be found in branches with the prefix **"archive-v"**.
