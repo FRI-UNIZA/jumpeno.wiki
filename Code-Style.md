@@ -1,6 +1,6 @@
 # Code style
 This document describes the code style rules agreed upon the team. The goal is to maintain readable and consistent code across the entire project. 
-## Braces
+## Brackets
 We use the **Allman (BSD) brace style** throughout the project.
 In this style, the opening brace of a block is placed on a new line below the line that triggers the block, rather than being attached to it.
 The same rule applies to the closing brace, which also appears on its own separate line.<br><br>
