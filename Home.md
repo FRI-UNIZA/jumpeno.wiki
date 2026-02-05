@@ -1,4 +1,4 @@
-<div align="center"># Jumpeno Wiki</div>
+<h1 align="center">Jumpeno Wiki</h1>
 <div align="center">
     <img width="300" alt="image" src="https://github.com/user-attachments/assets/da2935c4-f23c-4687-9480-1ee672acfda3" />
 </div>
