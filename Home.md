@@ -14,7 +14,7 @@ Repository file **"README.md"** contains all the information about starting and 
 
 You can find additional info in the provided wiki pages.
 
-<h2 align="center">Development Workflow</h2>
+## Development Workflow
 For details about branching model visit [Development Workflow](https://github.com/FRI-UNIZA/jumpeno/wiki/Development-Workflow).
 
 <h2 align="center">Versions</h2>
